@@ -1,6 +1,3 @@
-# Privacy Policy
-
-
 In below, "this app" refers to Audio Spectrum Analyzer for Android.
 
 
